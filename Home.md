@@ -13,7 +13,7 @@ example:
 	<script src="http://maxcdn.bootstrapcdn.com/bootstrap/3.3.6/js/bootstrap.min.js" integrity="sha256-KXn5puMvxCw+dAYznun+drMdG1IFl3agK0p/pqT9KAo= sha512-2e8qq0ETcfWRI4HJBzQiA3UoyFk6tbNyG+qSaIBZLyW9Xf3sWZHN/lxe9fTh1U45DpPf07yj94KsUHHWe4Yk1A==" crossorigin="anonymous"></script>
 	<script src="AjaxHelperLibrary.js"></script>
 	<script>
-		var ajaxObject = new AjaxHelper.AjaxClass(document);
+		var ajaxObject = new AjaxHelper.AjaxClass($);
 		
 		//ajaxObject.IncludeJqueryAndCss();
 		

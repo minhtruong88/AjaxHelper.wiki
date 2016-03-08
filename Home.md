@@ -22,6 +22,8 @@ example:
 			ajaxObject.FindByID("mybutton").click(buttonClick);
 		});
 		
+
+                //all this js code below can be moved to another js library and make the front page simple
 		function buttonClick()
 		{			
 			ajaxObject.SetText( ajaxObject.FindByID("mybutton"), "clicked me");
